@@ -1,0 +1,11 @@
+{
+  "link-with-alias:create-link": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": " "
+    }
+  ]
+}
